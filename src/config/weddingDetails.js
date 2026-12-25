@@ -1,6 +1,6 @@
 export const weddingDetails = {
   bride: 'Swathi Krishna',
-  groom: 'Nived V.',
+  groom: 'Nived',
   date: '2027-01-24T10:30:00+05:30',
   dateLabel: 'Sunday, 24 January 2027',
   time: '10:30 AM – 11:30 AM',
