@@ -12,5 +12,5 @@ export const weddingDetails = {
   brideFamily: 'Cheruvakkad Illam, Panikkode',
   groomFamily: 'Perumannath Mana, Sreekrishnapuram',
   whatsappNumber: '',
-  musicPath: '/audio/wedding-song.mp3'
+  musicPath: '/audio/Deepam%20Jwalika%20%E2%80%93%20Kerala%20Wedding%20Song.mp3'
 };
