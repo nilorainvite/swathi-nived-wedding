@@ -12,5 +12,5 @@ export const weddingDetails = {
   brideFamily: 'Cheruvakkad Illam, Panikkode',
   groomFamily: 'Perumannath Mana, Sreekrishnapuram',
   whatsappNumber: '',
-  musicPath: ''
+  musicPath: '/audio/wedding-song.mp3'
 };
