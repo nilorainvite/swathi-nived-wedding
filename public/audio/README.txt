@@ -1,0 +1,1 @@
+Add a properly licensed MP3 here as wedding-instrumental.mp3, then set musicPath in src/config/weddingDetails.js.
