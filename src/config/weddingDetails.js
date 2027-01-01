@@ -10,7 +10,7 @@ export const weddingDetails = {
   preWeddingDate: 'Saturday, 23 January 2027',
   preWeddingVenue: 'Galio Celebration, Panikkode',
   brideParents: ['Krishnanunni C.K.', 'Bindu V.S.'],
-  groomParents: ['Vishnu V.B.', 'Mini M.S.'],
+  groomParents: ['Vishnu P.B.', 'Mini M.S.'],
   brideFamily: 'Cheruvakkad Illam, Panikkode',
   groomFamily: 'Perumannath Mana, Sreekrishnapuram',
   whatsappNumber: '',
