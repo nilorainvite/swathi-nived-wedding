@@ -1,6 +1,6 @@
 // Original couple photographs supplied for Swathi Krishna & Nived.
 export const weddingImages = {
-  hero: '/images/swetha-01.jpg',
+  hero: '/images/swetha-03.webp',
   story: '/images/swetha-02.webp',
   gallery: [
     '/images/swetha-01.jpg','/images/swetha-02.webp','/images/swetha-03.webp',
