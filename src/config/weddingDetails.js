@@ -12,7 +12,7 @@ export const weddingDetails = {
   brideParents: ['Krishnanunni C.K.', 'Bindu V.S.'],
   groomParents: ['Vishnu P.B.', 'Mini M.S.'],
   brideFamily: 'Cheruvakkatt Illam, Pannicode',
-  groomFamily: 'Perumanath, Sreekrishnapuram',
+  groomFamily: 'Perumanath Mana, Sreekrishnapuram',
   whatsappNumber: '917736857387',
   musicPath: '/audio/wedding-song.mp3'
 };
