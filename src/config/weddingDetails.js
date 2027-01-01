@@ -11,7 +11,7 @@ export const weddingDetails = {
   preWeddingVenue: 'Galio Celebration, Panikkode',
   brideParents: ['Krishnanunni C.K.', 'Bindu V.S.'],
   groomParents: ['Vishnu P.B.', 'Mini M.S.'],
-  brideFamily: 'Cheruvakkad Illam, Panikkode',
+  brideFamily: 'Cheruvakkatt Illam, Pannicode',
   groomFamily: 'Perumannath Mana, Sreekrishnapuram',
   whatsappNumber: '',
   musicPath: '/audio/wedding-song.mp3'
